@@ -2,4 +2,4 @@
 
 ## you will need an account on byrd (see Naomi)
 
-## after you are comfortable with these techniques, try it on your own laptop!
+## after you are comfortable with these techniques on byrd, try it on your own laptop!
