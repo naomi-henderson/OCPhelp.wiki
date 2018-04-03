@@ -8,7 +8,7 @@
 * Each of us will choose a particular project that we would like to implement in python. Start thinking about what your project will be.
 * In real fun will start in May once we are all up and running in python!  Volunteers will present their own examples each week.
 
-##Here is the tentative schedule for April:  
+## Here is the tentative schedule for April:  
 ### Week 1 (April 2-5) 
 * set up your account and Jupyter notebook on server (ssh from laptop)
 * decide on your own first project
