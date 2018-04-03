@@ -4,7 +4,10 @@
 * Topics will be flexible and we hope our local experts will volunteer to present their favorite topics/examples
 
 ## April Schedule:
-* Chiara will start the meetings off on April 9th and April 11th, 2:00-3:00 in Ocean 104. Her topic will be the use of 'groupby' in pandas and xarray (mostly because Naomi has had trouble figuring it out on her own and needs to learn this). 
+* April 9  2:00-3:00pm in Ocean 104  The use of 'groupby' in pandas and xarray
+* April 11 2:00-3:00pm in Ocean 104  repeat of April 9
+
+## More information
 * We discussed many possible interesting future topics in our planning session (machine learning, xarray methods, advanced graphics, interactive graphics, cloud computing, etc)
 * suggestions and volunteers should contact Chiara (or Chiara will contact you ...)
 
