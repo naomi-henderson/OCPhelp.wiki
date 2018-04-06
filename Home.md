@@ -15,5 +15,5 @@ IDE (integrated/interactive development environment), learning to document, prot
 ### Ryan's Lessons (html versions):
 * [Lesson 1: Basic Python](https://rabernat.github.io/research_computing/intro-to-python.html)
 * [Lesson 2: Numpy and Matplotlib](https://rabernat.github.io/research_computing/numpy-arrays-and-matplotlib.html)
-* [Lesson 3: Pandas with Earthquake Data](https://rabernat.github.io/research_computing/pandas.html)
-* [Lesson 4: xray and Pacific SSTs](https://rabernat.github.io/research_computing/xarray.html)
+* [Lesson 3: Pandas for Tabular Data](https://rabernat.github.io/research_computing/pandas.html)
+* [Lesson 4: Xarray for Multidimensional Data](https://rabernat.github.io/research_computing/xarray.html)
