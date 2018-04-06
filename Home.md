@@ -2,7 +2,7 @@
 
 ***
 
-### Note: you will initially need an account on the machine 'byrd' in order to follow along with us, see Naomi. If you already have access to Jupyter Lab or Jupyter Notebooks then you should be able to join our project next month after making sure you understand the basic material in Ryan's notebooks. Note that three years ago when he worked through these notebooks in the 'One Day Tutorial', xarray was called xray.
+### Note: you will initially need an account on the machine 'byrd' in order to follow along with us, see Naomi. If you already have access to Jupyter Lab or Jupyter Notebooks then you should be able to join our project next month after making sure you understand the basic material in Ryan's notebooks. 
 
 ***
 
