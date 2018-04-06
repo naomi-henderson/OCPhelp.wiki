@@ -12,8 +12,8 @@
 IDE (integrated/interactive development environment), learning to document, protect and collaborate with tools such as git and GitHub. We will each choose a project on which to practice and expand this study.
 * After you are comfortable with these techniques on byrd, you will be expected to configure your own machine or use JupiterLab in the cloud to continue with your projects.
 
-### Ryan's notebooks in nbviewer:
-* [Lesson 1: Basic Python](http://nbviewer.ipython.org/github/rabernat/python_teaching/blob/master/one_day_workshop/01_core_python.ipynb)
-* [Lesson 2: Numpy and Matplotlib](http://nbviewer.ipython.org/github/rabernat/python_teaching/blob/master/one_day_workshop/02_numpy_and_matplotlib.ipynb)
-* [Lesson 3: Pandas with Earthquake Data](http://nbviewer.ipython.org/github/rabernat/python_teaching/blob/master/one_day_workshop/03_pandas_earthquake.ipynb)
-* [Lesson 4: xray and Pacific SSTs](http://nbviewer.ipython.org/github/rabernat/python_teaching/blob/master/one_day_workshop/04_xray_sst.ipynb)
+### Ryan's Lessons (html versions):
+* [Lesson 1: Basic Python](https://rabernat.github.io/research_computing/intro-to-python.html)
+* [Lesson 2: Numpy and Matplotlib](https://rabernat.github.io/research_computing/numpy-arrays-and-matplotlib.html)
+* [Lesson 3: Pandas with Earthquake Data](https://rabernat.github.io/research_computing/pandas.html)
+* [Lesson 4: xray and Pacific SSTs](https://rabernat.github.io/research_computing/xarray.html)
