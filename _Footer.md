@@ -8,7 +8,6 @@
 * [git](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 
 ### Documentation
-
 * [Managing conda environments](https://conda.io/docs/user-guide/tasks/manage-environments.html)
 * [Numpy documentation](http://docs.scipy.org/doc/numpy/reference/)
 * [Xarray documentation](http://xarray.pydata.org/en/stable/index.html)
