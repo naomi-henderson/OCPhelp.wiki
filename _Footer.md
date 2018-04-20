@@ -1,3 +1,12 @@
 * [Beginner notebooks](http://byrd.ldeo.columbia.edu/notebooks)
 * [Advanced notebooks](http://byrd.ldeo.columbia.edu/Advanced-notebooks)
 * [our conda environment](http://byrd.ldeo.columbia.edu/pangeo_environment.yml)
+
+### Cheat Sheets
+* [unix/linux](https://files.fosswire.com/2007/08/fwunixref.pdf)
+* [conda](https://conda.io/docs/_downloads/conda-cheatsheet.pdf)
+* [git](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
+
+### Documentation
+* Xarray [documentation](http://xarray.pydata.org/en/stable/index.html)
+* [Managing conda environments](https://conda.io/docs/user-guide/tasks/manage-environments.html)
