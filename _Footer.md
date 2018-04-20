@@ -5,6 +5,7 @@
 ### Cheat Sheets
 * [unix/linux](https://files.fosswire.com/2007/08/fwunixref.pdf)
 * [conda](https://conda.io/docs/_downloads/conda-cheatsheet.pdf)
+* [python3 basics](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf)
 * [git](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 * [scipy linear algebra](https://s3.amazonaws.com/assets.datacamp.com/blog_assets/Python_SciPy_Cheat_Sheet_Linear_Algebra.pdf)
 
