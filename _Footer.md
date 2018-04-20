@@ -8,5 +8,15 @@
 * [git](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 
 ### Documentation
-* Xarray [documentation](http://xarray.pydata.org/en/stable/index.html)
+
 * [Managing conda environments](https://conda.io/docs/user-guide/tasks/manage-environments.html)
+* [Numpy documentation](http://docs.scipy.org/doc/numpy/reference/)
+* [Xarray documentation](http://xarray.pydata.org/en/stable/index.html)
+
+### Tutorials
+* The [**"official" Python Tutorial**](https://docs.python.org/3/tutorial/)
+* Ryan's [**RESEARCH COMPUTING IN EARTH SCIENCES**](https://rabernat.github.io/research_computing/)
+* [**eScience tutorials**](https://github.com/uwescience/eScience_tutorials)
+  
+### Examples:
+  - Nicolas Fauchereau's [EOF example](http://nbviewer.jupyter.org/github/nicolasfauchereau/metocean/blob/master/notebooks/eofs_EOF_decomposition.ipynb)  (needs to be updated)
