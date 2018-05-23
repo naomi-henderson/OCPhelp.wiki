@@ -1,6 +1,6 @@
 # Welcome to the OCPhelp wiki for the morning novice/beginner study group.
 
-# UPDATE - June 2018
+# UPDATE - May 24, 2018
 
 The morning group has now completed the two months and everyone has 'graduated' to the afternoon Advanced group. Congrats to all.  The 'byrd' linux box will soon revert to a number-crunching machine, but feel free to continue to use the notebooks and wiki entries in this GitHub repository.
 
